@@ -2,6 +2,8 @@
 
 Juego 2D de supervivencia con vista cenital, desarrollado con Unity 6 y C#. Elige una dificultad y resiste las oleadas de enemigos hasta que termine el tiempo.
 
+**[Jugar en el navegador](https://pabloromancalero.itch.io/beaver-siege)** (en itch.io, con ordenador y teclado)
+
 ## Cómo se juega
 
 - Los enemigos aparecen por oleadas y te persiguen. A mayor dificultad, aparecen con más frecuencia.
